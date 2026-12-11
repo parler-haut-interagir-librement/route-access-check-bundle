@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=8572abe515e784341bdafd3b75074413f46c470ee1ccbb43a67371e73314fc58 -->
+<!-- phil-dev source-sha256=cab4bc0eb76d4a39fc8502774f430b31375b46a858a218fd6c88ac51e0024803 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,23 @@ Tous les changements notables de `phil/route-access-check-bundle` sont consigné
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.3.0-alpha - 2026-12-11
 
-La prochaine version est la 0.2.0-alpha.
+### Modifié
+
+- Accepte `phil/route-access-check` 0.3.0-alpha, sortie le même jour, ainsi que 0.2.
+
+### Ajouté
+
+- La revue de production de phil/route-access-check dans les environnements de `production.environments`, `prod` par
+  défaut et parmi ceux d'`environments` : le mode débogage, le profileur et ses routes, les source maps de
+  `production.public_directory`, les routes de `production.api_documentation_paths`, une plage `trusted_proxies` de
+  toutes les adresses. `ProductionReviewPass` lit le profileur et les mandataires de confiance,
+  `ProductionSettingsFactory` construit les réglages quand la commande s'exécute.
+- Les revues de l'application, qui implémentent `RouteCollectionReview`, reçoivent par autoconfiguration l'étiquette
+  `phil_route_access_check.review` ; `PhilRouteAccessCheckBundle::REVIEW_TAG`.
+
+## 0.2.0-alpha - 2026-12-08
 
 ### Modifié
 
