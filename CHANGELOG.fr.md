@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=cab4bc0eb76d4a39fc8502774f430b31375b46a858a218fd6c88ac51e0024803 -->
+<!-- phil-dev source-sha256=3f918e733aa9ae83e5beedf6c33f06713d024481bee6f8bdcf92d419818d6520 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/route-access-check-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.1-alpha - 2026-12-16
+
+### Sécurité
+
+- Exige `symfony/http-foundation` et `symfony/routing` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16
+  corrigent les avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés :
+  `symfony/http-foundation` `CVE-2026-149603` (élevé), `CVE-2026-149628` (élevé), `CVE-2026-151726` (élevé),
+  `CVE-2026-149601`, `CVE-2026-149602`, `CVE-2026-149622`, `CVE-2026-151222` et `CVE-2026-150267` ; `symfony/routing`
+  `CVE-2026-149619`, `CVE-2026-149620` et `CVE-2026-149621`.
+- Exige `phil/route-access-check` 0.3.1-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.3.0-alpha - 2026-12-11
 
